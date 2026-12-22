@@ -44,7 +44,7 @@ final class Documento
             return $this;
         }
 
-        $terminais = ['autorizado', 'rejeitado', 'cancelado', 'contingencia', 'erro'];
+        $terminais = ['autorizado', 'rejeitado', 'cancelado', 'contingencia', 'erro', 'authorized', 'rejected', 'cancelled', 'contingency', 'error'];
         $inicio = microtime(true);
 
         while (!in_array($this->status(), $terminais, true)) {
